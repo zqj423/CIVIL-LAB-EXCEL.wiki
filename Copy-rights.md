@@ -1,7 +1,7 @@
 The project is under the Creative Commons license（CC）copy-right protection （CC-BY-SA-NC）. 
 
 
-![](https://creativecommons.org/images/deed/nc_white_x2.png)
+![c c](https://licensebuttons.net/l/by-nc-sa/3.0/88x31.png)
 
 BY： Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 
