@@ -7,5 +7,5 @@ SA： （Share-alike） Licensees may distribute derivative works only under a l
 
 NC： Licensees may copy, distribute, display, and perform the work and make derivative works and remixes based on it only for non-commercial purposes.
 
-More about the licenses please check the website：[Creative commons]
+More about the licenses please check the website：[creative commons](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
