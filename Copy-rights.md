@@ -1,11 +1,13 @@
 The project is under the Creative Commons license（CC）copy-right protection （CC-BY-SA-NC）. 
 
 
-BY： Licensees may copy, distribute, display and perform the work and make derivative works and remixes based on it only if they give the author or licensor the credits (attribution) in the manner specified by these.
+![](https://creativecommons.org/images/deed/nc_white_x2.png)
 
-SA： （Share-alike） Licensees may distribute derivative works only under a license identical ("not more restrictive") to the license that governs the original work.
+BY： Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 
-NC： Licensees may copy, distribute, display, and perform the work and make derivative works and remixes based on it only for non-commercial purposes.
+SA： ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+NC： NonCommercial — You may not use the material for commercial purposes.
 
 More about the licenses please check the website：[creative commons](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
